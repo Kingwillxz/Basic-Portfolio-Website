@@ -1,0 +1,165 @@
+/* RESET AND BASE STYLES */
+/* Remove default margin and padding from all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Makes padding and border included in element's total width/height */
+}
+
+/* Set base font and background for entire page */
+body {
+    font-family: Arial, sans-serif; /* Simple, readable font */
+    line-height: 1.6; /* Makes text easier to read */
+    color: #333; /* Dark gray text - easy on the eyes */
+    background-color: #fff; /* White background as requested */
+}
+
+/* HEADER STYLES */
+header {
+    background-color: #f4f4f4; /* Light gray background for header */
+    padding: 1rem; /* Adds space inside the header */
+    text-align: center; /* Centers content horizontally */
+    position: sticky; /* Header stays at top when scrolling */
+    top: 0;
+    z-index: 100; /* Ensures header stays above other content */
+}
+
+/* Website title in header */
+header h1 {
+    margin-bottom: 0.5rem; /* Space below the title */
+    color: #222; /* Slightly darker than body text */
+}
+
+/* NAVIGATION STYLES */
+nav ul {
+    list-style: none; /* Removes bullet points from list */
+    display: flex; /* Makes list items sit side by side */
+    justify-content: center; /* Centers the navigation items */
+    flex-wrap: wrap; /* Allows items to wrap on small screens */
+}
+
+nav li {
+    margin: 0 1rem; /* Space between navigation items */
+}
+
+/* Style for navigation links */
+nav a {
+    text-decoration: none; /* Removes underline from links */
+    color: #333; /* Dark text color */
+    padding: 0.5rem 1rem; /* Adds clickable area around links */
+    border-radius: 4px; /* Rounds the corners slightly */
+    transition: background-color 0.3s; /* Smooth color change on hover */
+}
+
+/* Change background when user hovers over nav links */
+nav a:hover {
+    background-color: #e0e0e0; /* Light gray background on hover */
+}
+
+/* MAIN CONTENT STYLES */
+main {
+    max-width: 800px; /* Limits how wide content can get on large screens */
+    margin: 0 auto; /* Centers the main content horizontally */
+    padding: 2rem 1rem; /* Adds space around main content */
+}
+
+/* HERO SECTION (Home) */
+.hero {
+    text-align: center; /* Centers text in hero section */
+    padding: 3rem 1rem; /* More padding for visual importance */
+    margin-bottom: 2rem; /* Space below hero section */
+}
+
+.hero h2 {
+    font-size: 2rem; /* Larger font for main heading */
+    margin-bottom: 1rem; /* Space below heading */
+}
+
+/* SECTION STYLES - Applies to About, Projects, and Contact sections */
+.section {
+    margin-bottom: 3rem; /* Space between sections */
+    padding: 1.5rem; /* Space inside each section */
+    border-radius: 8px; /* Rounds the corners of sections */
+    background-color: #f9f9f9; /* Very light gray background for sections */
+}
+
+.section h2 {
+    margin-bottom: 1rem; /* Space below section headings */
+    color: #222; /* Dark color for headings */
+    border-bottom: 2px solid #ddd; /* Line under section headings */
+    padding-bottom: 0.5rem; /* Space between heading text and line */
+}
+
+/* PROJECTS SECTION */
+.projects-container {
+    display: flex; /* Makes project cards sit side by side */
+    flex-wrap: wrap; /* Allows cards to wrap to next line on small screens */
+    gap: 1rem; /* Space between project cards */
+    margin-top: 1.5rem; /* Space above project cards */
+}
+
+/* Individual project card styling */
+.project-card {
+    flex: 1; /* Cards will grow to fill available space */
+    min-width: 250px; /* Minimum width before wrapping */
+    background-color: white; /* White background for cards */
+    padding: 1.5rem; /* Space inside cards */
+    border-radius: 6px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+.project-card h3 {
+    margin-bottom: 0.5rem; /* Space below project title */
+    color: #444; /* Medium gray for project titles */
+}
+
+/* CONTACT SECTION */
+.contact-info {
+    margin-top: 1.5rem; /* Space above contact info */
+}
+
+.contact-info p {
+    margin-bottom: 0.75rem; /* Space between contact items */
+}
+
+/* Style for all links (not just navigation) */
+a {
+    color: #0066cc; /* Standard blue for links */
+    text-decoration: none; /* Remove underline */
+}
+
+/* Underline links on hover for better usability */
+a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER STYLES */
+footer {
+    text-align: center; /* Center footer text */
+    padding: 1.5rem; /* Space inside footer */
+    background-color: #f4f4f4; /* Same light gray as header */
+    color: #666; /* Medium gray text */
+    margin-top: 2rem; /* Space above footer */
+}
+
+/* RESPONSIVE DESIGN - Adjusts layout for mobile devices */
+@media (max-width: 600px) {
+    /* Stack navigation items vertically on small screens */
+    nav ul {
+        flex-direction: column; /* Changes from horizontal to vertical */
+    }
+    
+    nav li {
+        margin: 0.25rem 0; /* Adjust spacing for vertical layout */
+    }
+    
+    /* Reduce padding on small screens to save space */
+    .hero {
+        padding: 2rem 1rem;
+    }
+    
+    /* Make project cards full width on small screens */
+    .project-card {
+        min-width: 100%; /* Cards take full width */
+    }
+}
